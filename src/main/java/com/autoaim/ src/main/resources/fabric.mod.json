@@ -1,1 +1,15 @@
-
+{
+"schemaVersion": 1,
+"id": "autoaim",
+"version": "${version}",
+"name": "AutoAim",
+"description": "Client-side trigger helper with a friends ignore list.",
+"environment": "client",
+"entrypoints": { "client": ["com.autoaim.AutoAimClient"] },
+"depends": {
+"fabricloader": ">=0.18.3",
+"minecraft": "1.21.11",
+"java": ">=21",
+"fabric-api": "*"
+}
+}
